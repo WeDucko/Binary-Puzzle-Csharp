@@ -2,27 +2,27 @@ namespace BinaryPuzzleGame.Core
 {
     public class Board
     {
-        private int[,] grid;
+        private Cell[,] grid;
         public int Size {get;}
         //Default constructor
         public Board(int size)
         {
             this.Size = size;
-            grid = new int[size, size];
-            InitializeToEmpty(grid);
+            grid = new Cell[size, size];
+            InitializeToEmpty();
         }
         //Copy Constructor
         public Board(Board board)
         {
             Size = board.Size;
             
-            grid = new int[Size, Size];
+            grid = new Cell[Size, Size];
 
             for (int r = 0; r < Size; r++)
             {
                 for (int c = 0; c < Size; c++)
                 {
-                    grid[r, c] = board.grid[r, c];
+                    grid[r, c] = new Cell(board.grid[r, c]);
                 }
             }
         }
@@ -30,34 +30,34 @@ namespace BinaryPuzzleGame.Core
         public Board(int[,] initialGrid)
         {
             Size = initialGrid.GetLength(0);
-            grid = new int[Size,Size];
+            grid = new Cell[Size, Size];
             for (int i = 0; i < Size; i++)
             {
                 for (int j = 0; j< Size; j++)
                 {
-                    grid[i,j] = initialGrid[i,j];
+                    grid[i,j] = new Cell(initialGrid[i,j]);
                 }
             }
         }
         // Gets a value at a certain postion
-        public int GetCell(int row, int col)
+        public int GetCellValue(int row, int col)
         {
-            return grid[row,col];
+            return grid[row,col].Value;
         }
         //Set a value at a cell
-        public void SetCell(int row, int col, int value)
+        public void SetCellValue(int row, int col, int value)
         {
-            grid[row,col] = value;
+            grid[row,col].SetValue(value);
         }
         //checks if cell is empty
         public bool IsEmpty(int row, int col)
         {
-            return grid[row,col] == -1;
+            return grid[row,col].IsEmpty();
         }
         //returns cell to -1 for backtracking
         public void ClearCell(int row, int col)
         {
-            grid[row,col] = -1;
+            grid[row,col].Clear();
         }
         //returns entire row
         public int[] GetRow(int row)
@@ -65,7 +65,7 @@ namespace BinaryPuzzleGame.Core
             int[] result = new int[Size];
             for(int i = 0; i < Size; i++)
             {
-                result[i] = grid[row,i];
+                result[i] = grid[row,i].Value;
             }
             return result;
         }
@@ -75,7 +75,7 @@ namespace BinaryPuzzleGame.Core
             int[] result = new int[Size];
             for(int i = 0; i < Size; i++)
             {
-                result[i] = grid[i,col];
+                result[i] = grid[i,col].Value;
             }
             return result;
         }
@@ -111,42 +111,21 @@ namespace BinaryPuzzleGame.Core
             {
                 for (int j = 0; j < Size; j++)
                 {
-                    if (grid[i,j] == -1)
+                    if (grid[i,j].IsEmpty())
                         return false;
                 }
 
             }
             return true;
         }
-        public bool RowsAreEqual(int row1,int row2)
-        {
-            for (int col = 0; col < Size; col++)
-            {
-                if(GetCell(row1,col) != GetCell(row2,col))
-                    return false;
-            }
-            return true;
-
-        }
-        public bool ColsAreEqual(int col1,int col2)
-        {
-            for (int row = 0; row < Size; row++)
-            {
-                if(GetCell(row,col1) != GetCell(row,col2))
-                    return false;
-            }
-            return true;
-
-        }
-        
         //Initializes the board to be filled with -1 meaning empty
-        private void InitializeToEmpty(int[,] grid)
+        private void InitializeToEmpty()
         {
             for (int i = 0; i < Size; i++)
             {
                 for (int j = 0; j < Size; j++)
                 {
-                    grid[i,j] = -1;
+                    grid[i,j] = new Cell();
                 }
             
             }

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Binary-Puzzle-Csharp/1.0.0": {
+        "runtime": {
+          "Binary-Puzzle-Csharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Binary-Puzzle-Csharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

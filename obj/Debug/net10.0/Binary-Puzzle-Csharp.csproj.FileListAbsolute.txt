@@ -1,0 +1,15 @@
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\bin\Debug\net10.0\Binary-Puzzle-Csharp.exe
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\bin\Debug\net10.0\Binary-Puzzle-Csharp.deps.json
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\bin\Debug\net10.0\Binary-Puzzle-Csharp.runtimeconfig.json
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\bin\Debug\net10.0\Binary-Puzzle-Csharp.dll
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\bin\Debug\net10.0\Binary-Puzzle-Csharp.pdb
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.AssemblyInfoInputs.cache
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.AssemblyInfo.cs
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.csproj.CoreCompileInputs.cache
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.sourcelink.json
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.dll
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\refint\Binary-Puzzle-Csharp.dll
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.pdb
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\Binary-Puzzle-Csharp.genruntimeconfig.cache
+C:\Users\jacob\projects\Active projects\BinaryPuzzleGame\obj\Debug\net10.0\ref\Binary-Puzzle-Csharp.dll
